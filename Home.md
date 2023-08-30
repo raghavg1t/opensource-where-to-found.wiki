@@ -1,4 +1,4 @@
-mailing list will give details of opensource
+mailing list will give details of opensource (kunal kushwaha mentioned about mailing list in his video about good first issue)
 ChatGPT
 Yes, mailing lists can be a valuable source of information for staying updated about open-source projects and communities. Mailing lists provide a means of communication and collaboration among developers, contributors, and users of open-source projects. They are often used to discuss development progress, announce releases, share updates, and seek help or advice.
 
@@ -26,7 +26,7 @@ If you're interested in a specific open-source project, be sure to check the pro
 
 
 User
-slack channel gives details of goodfirst issues
+slack channel gives details of goodfirst issues (kunal kushwaha mentioned about mailing list in his video about good first issue)
 ChatGPT
 Yes, Slack channels can indeed be used to provide information about "good first issues" in open-source projects. "Good first issues" are tasks that are generally considered to be suitable for newcomers to the project. They are often designed to be relatively simple and serve as a way for new contributors to get familiar with the project's codebase, development processes, and community.
 
